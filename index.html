@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jediel ADEFOULOU — Cybersecurity Analyst & Operations Leader</title>
+    <meta name="description" content="Cybersecurity Analyst, Operations Leader, and AI-Security Researcher based in Benin. 6+ years of experience.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root{--bg:#0a0e17;--bg2:#111827;--card:#1a2234;--accent:#00d4aa;--adim:rgba(0,212,170,.12);--aglow:rgba(0,212,170,.3);--t1:#e2e8f0;--t2:#94a3b8;--t3:#64748b;--brd:#1e293b;--ba:rgba(0,212,170,.25);--fd:'Outfit',sans-serif;--fm:'JetBrains Mono',monospace;--nav-bg:rgba(10,14,23,.88);--particle-r:0;--particle-g:212;--particle-b:170}
+        body.light{--bg:#f8fafc;--bg2:#f1f5f9;--card:#ffffff;--accent:#008d6b;--adim:rgba(0,141,107,.08);--aglow:rgba(0,141,107,.2);--t1:#1a1a2e;--t2:#475569;--t3:#94a3b8;--brd:#e2e8f0;--ba:rgba(0,141,107,.2);--nav-bg:rgba(248,250,252,.92);--particle-r:0;--particle-g:141;--particle-b:107}
+        body,body *{transition:background-color .4s,color .3s,border-color .3s,box-shadow .3s}
+        /* Exclude animations from global transition */
+        .pc,.cc,.btn,.tag,.cl,.stat,.hero-content,.photo-wrap,[class*="fi"]{transition:all .4s}
+        *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+        body{font-family:var(--fd);background:var(--bg);color:var(--t1);line-height:1.7;overflow-x:hidden}
+        ::selection{background:var(--accent);color:var(--bg)}
+        body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");pointer-events:none;z-index:9999}
+        nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1rem 2rem;background:var(--nav-bg);backdrop-filter:blur(20px);border-bottom:1px solid var(--brd);display:flex;justify-content:space-between;align-items:center}
+        .nav-logo{font-family:var(--fm);font-size:.9rem;color:var(--accent);font-weight:500}.nav-logo span{color:var(--t3)}
+        .nav-right{display:flex;align-items:center;gap:1rem}
+        .nav-links{display:flex;gap:1.75rem;list-style:none}
+        .nav-links a{color:var(--t2);text-decoration:none;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;transition:color .3s}
+        .nav-links a:hover{color:var(--accent)}
+        /* ─── THEME + LANG TOGGLES ─── */
+        .toggle-group{display:flex;gap:.5rem;align-items:center}
+        .lang-switch,.theme-switch{display:flex;background:var(--card);border:1px solid var(--brd);border-radius:6px;overflow:hidden}
+        .lang-btn,.theme-btn{padding:.4rem .7rem;font-family:var(--fm);font-size:.7rem;background:transparent;border:none;color:var(--t3);cursor:pointer;transition:all .3s}
+        .lang-btn.active,.theme-btn.active{background:var(--accent);color:var(--bg);font-weight:600}
+        .theme-btn{font-size:.85rem;padding:.35rem .6rem;line-height:1}
+        /* ─── LIGHT MODE OVERRIDES ─── */
+        body.light::before{opacity:.01}
+        body.light .photo-wrap{border-color:var(--brd);box-shadow:0 8px 30px rgba(0,0,0,.1)}
+        body.light .photo-wrap::after{border-color:var(--accent);opacity:.3}
+        body.light .photo-wrap img{filter:grayscale(10%)}
+        body.light .pc{box-shadow:0 2px 12px rgba(0,0,0,.06)}
+        body.light .pc:hover{box-shadow:0 12px 40px rgba(0,0,0,.1)}
+        body.light .stat,.body.light .cc{box-shadow:0 1px 8px rgba(0,0,0,.05)}
+        body.light .hl{background:linear-gradient(135deg,#008d6b,#0097b2);-webkit-background-clip:text;background-clip:text}
+        body.light .hero::after{background:radial-gradient(circle,rgba(0,141,107,.06) 0%,transparent 70%)}
+        body.light .tl::before{background:var(--brd)}
+        body.light .bp-hold{border-color:var(--brd)}
+        body.light .nav-links.active{background:var(--bg2)}
+        .hamburger{display:none;background:none;border:none;color:var(--t1);font-size:1.5rem;cursor:pointer}
+        section{max-width:1100px;margin:0 auto;padding:6rem 2rem}
+        .sh{margin-bottom:3.5rem}
+        .sl{font-family:var(--fm);font-size:.73rem;color:var(--accent);letter-spacing:.2em;text-transform:uppercase;margin-bottom:.75rem}
+        .st{font-size:2rem;font-weight:600;letter-spacing:-.02em}
+        .sd{width:60px;height:2px;background:var(--accent);margin-top:1rem}
+
+        .hero{min-height:100vh;display:flex;align-items:center;padding:8rem 2rem 4rem;max-width:1100px;margin:0 auto;position:relative}
+        .hero-inner{display:flex;align-items:center;gap:4rem;width:100%}
+        .hero-content{flex:1;position:relative;z-index:2}
+        .photo-wrap{flex-shrink:0;width:220px;height:220px;border-radius:50%;overflow:hidden;border:3px solid var(--brd);position:relative;box-shadow:0 0 60px rgba(0,212,170,.1)}
+        .photo-wrap::after{content:'';position:absolute;inset:-3px;border-radius:50%;border:2px solid var(--accent);opacity:.3;animation:rp 3s ease-in-out infinite}
+        @keyframes rp{0%,100%{opacity:.2;transform:scale(1)}50%{opacity:.5;transform:scale(1.03)}}
+        .photo-wrap img{width:100%;height:100%;object-fit:cover;object-position:center top;filter:grayscale(20%);transition:filter .4s}
+        .photo-wrap:hover img{filter:grayscale(0%)}
+        .hero-tag{font-family:var(--fm);font-size:.78rem;color:var(--accent);letter-spacing:.15em;text-transform:uppercase;margin-bottom:1.5rem;display:flex;align-items:center;gap:.75rem}
+        .hero-tag::before{content:'';width:40px;height:1px;background:var(--accent)}
+        .hero h1{font-size:clamp(2.2rem,5vw,4rem);font-weight:700;line-height:1.1;letter-spacing:-.03em;margin-bottom:1.5rem}
+        .hl{background:linear-gradient(135deg,var(--accent),#00b4d8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+        .hero-desc{font-size:1.1rem;color:var(--t2);max-width:560px;line-height:1.8;margin-bottom:2.5rem}
+        .hero-links{display:flex;gap:1rem;flex-wrap:wrap}
+        .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.4rem;border-radius:6px;font-family:var(--fm);font-size:.82rem;text-decoration:none;transition:all .3s;font-weight:500}
+        .bp{background:var(--accent);color:var(--bg);border:1px solid var(--accent)}.bp:hover{background:transparent;color:var(--accent);box-shadow:0 0 20px var(--aglow)}
+        .bo{background:transparent;color:var(--t1);border:1px solid var(--brd)}.bo:hover{border-color:var(--accent);color:var(--accent)}
+        .hero::after{content:'';position:absolute;top:10%;right:-5%;width:450px;height:450px;background:radial-gradient(circle,var(--adim) 0%,transparent 70%);border-radius:50%;filter:blur(80px);z-index:0}
+
+        .about-grid{display:grid;grid-template-columns:2fr 1fr;gap:4rem;align-items:start}
+        .about-text{color:var(--t2);font-size:1.02rem;line-height:1.9}.about-text p+p{margin-top:1.2rem}
+        .about-stats{display:grid;gap:1.25rem}
+        .stat{background:var(--card);border:1px solid var(--brd);border-radius:8px;padding:1.4rem;transition:border-color .3s}
+        .stat:hover{border-color:var(--ba)}
+        .sn{font-family:var(--fm);font-size:1.8rem;font-weight:700;color:var(--accent)}
+        .slb{font-size:.82rem;color:var(--t3);margin-top:.2rem}
+
+        .tl{position:relative}.tl::before{content:'';position:absolute;left:0;top:0;bottom:0;width:1px;background:var(--brd)}
+        .ti{padding-left:2.5rem;margin-bottom:2.75rem;position:relative}
+        .ti::before{content:'';position:absolute;left:-4px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--aglow)}
+        .td{font-family:var(--fm);font-size:.78rem;color:var(--accent);margin-bottom:.4rem}
+        .tr{font-size:1.2rem;font-weight:600;margin-bottom:.2rem}
+        .tc{color:var(--t2);font-size:.92rem;margin-bottom:.6rem}
+        .tds{color:var(--t3);font-size:.88rem;line-height:1.8}
+        .tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.7rem}
+        .tag{font-family:var(--fm);font-size:.68rem;padding:.25rem .6rem;background:var(--adim);color:var(--accent);border-radius:4px}
+
+        .pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:1.5rem}
+        .pc{background:var(--card);border:1px solid var(--brd);border-radius:10px;padding:1.75rem;transition:all .3s;position:relative;overflow:hidden}
+        .pc:hover{border-color:var(--ba);transform:translateY(-3px);box-shadow:0 16px 40px rgba(0,0,0,.3)}
+        .pc::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--accent),transparent);opacity:0;transition:opacity .3s}
+        .pc:hover::before{opacity:1}
+        .pi{font-size:1.4rem;margin-bottom:.8rem}
+        .pt{font-size:1.1rem;font-weight:600;margin-bottom:.6rem}
+        .pdesc{color:var(--t3);font-size:.88rem;line-height:1.7;margin-bottom:.8rem}
+        .pl{font-family:var(--fm);font-size:.78rem;color:var(--accent);text-decoration:none;display:inline-flex;align-items:center;gap:.4rem;transition:gap .3s}
+        .pl:hover{gap:.8rem}
+
+        .sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2rem}
+        .sk h3{font-family:var(--fm);font-size:.82rem;color:var(--accent);letter-spacing:.1em;text-transform:uppercase;margin-bottom:1rem;padding-bottom:.7rem;border-bottom:1px solid var(--brd)}
+        .skl{list-style:none;display:flex;flex-direction:column;gap:.55rem}
+        .skl li{color:var(--t2);font-size:.88rem;padding-left:1.2rem;position:relative}
+        .skl li::before{content:'›';position:absolute;left:0;color:var(--accent);font-weight:700}
+
+        .cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+        .cc{background:var(--card);border:1px solid var(--brd);border-radius:8px;padding:1.4rem;transition:border-color .3s}
+        .cc:hover{border-color:var(--ba)}
+        .cy{font-family:var(--fm);font-size:.73rem;color:var(--accent)}
+        .cn{font-weight:600;font-size:.92rem;margin-top:.4rem}
+        .ci{font-size:.78rem;color:var(--t3);margin-top:.2rem}
+
+        .bp-hold{background:var(--card);border:1px dashed var(--brd);border-radius:10px;padding:3rem;text-align:center}
+        .bp-hold p{color:var(--t3);font-size:.95rem}
+        .coming{font-family:var(--fm);color:var(--accent);font-size:.82rem;margin-top:.7rem}
+
+        .cc-content{text-align:center;max-width:600px;margin:0 auto}
+        .cc-content p{color:var(--t2);font-size:1.05rem;margin-bottom:2rem}
+        .cls{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap}
+        .cl{display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.2rem;background:var(--card);border:1px solid var(--brd);border-radius:8px;color:var(--t2);text-decoration:none;font-size:.88rem;transition:all .3s}
+        .cl:hover{border-color:var(--accent);color:var(--accent)}
+
+        footer{text-align:center;padding:3rem 2rem;border-top:1px solid var(--brd);color:var(--t3);font-size:.78rem;font-family:var(--fm)}
+
+        @media(max-width:768px){
+            .nav-links{display:none}.hamburger{display:block}
+            .nav-links.active{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--bg2);padding:1.5rem 2rem;border-bottom:1px solid var(--brd)}
+            .hero-inner{flex-direction:column-reverse;text-align:center;gap:2rem}
+            .hero-tag{justify-content:center}.hero-links{justify-content:center;flex-direction:column;align-items:center}
+            .photo-wrap{width:170px;height:170px}
+            .about-grid{grid-template-columns:1fr;gap:2rem}
+            .about-stats{grid-template-columns:repeat(2,1fr)}
+            .pg{grid-template-columns:1fr}
+            .toggle-group{gap:.4rem}
+            .lang-btn,.theme-btn{padding:.35rem .5rem;font-size:.65rem}
+        }
+        .fi{opacity:0;transform:translateY(25px);transition:all .6s ease-out}.fi.v{opacity:1;transform:translateY(0)}
+        @keyframes pu{0%,100%{opacity:1}50%{opacity:.4}}
+        .cur{display:inline-block;width:2px;height:1.1em;background:var(--accent);margin-left:3px;animation:pu 1s infinite;vertical-align:text-bottom}
+        /* ─── ANIMATED BACKGROUND PARTICLES ─── */
+        #particles{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none}
+        .hero,.fi{position:relative;z-index:1}
+        nav{z-index:100}
+
+        /* ─── TYPING ANIMATION ─── */
+        .typing{overflow:hidden;white-space:nowrap;border-right:2px solid var(--accent);animation:typing 2.5s steps(40) 0.5s forwards,blink .6s step-end infinite}
+        @keyframes typing{from{max-width:0}to{max-width:100%}}
+        @keyframes blink{50%{border-color:transparent}}
+
+        /* ─── STAGGERED REVEALS ─── */
+        .stagger>*{opacity:0;transform:translateY(20px);animation:stagger-in 0.5s ease-out forwards}
+        .stagger.v>*:nth-child(1){animation-delay:.1s}
+        .stagger.v>*:nth-child(2){animation-delay:.2s}
+        .stagger.v>*:nth-child(3){animation-delay:.3s}
+        .stagger.v>*:nth-child(4){animation-delay:.4s}
+        .stagger.v>*:nth-child(5){animation-delay:.5s}
+        .stagger.v>*:nth-child(6){animation-delay:.6s}
+        @keyframes stagger-in{to{opacity:1;transform:translateY(0)}}
+
+        /* ─── FLOATING CARDS ─── */
+        .pc{transition:all .4s cubic-bezier(.175,.885,.32,1.275)}
+        .pc:hover{transform:translateY(-8px) scale(1.02);box-shadow:0 20px 50px rgba(0,212,170,.12)}
+
+        /* ─── GLOWING TAGS ─── */
+        .tag{transition:all .3s}.tag:hover{background:var(--accent);color:var(--bg);transform:scale(1.1)}
+
+        /* ─── TIMELINE SLIDE IN ─── */
+        .ti{opacity:0;transform:translateX(-30px);transition:all .6s ease-out}
+        .ti.v{opacity:1;transform:translateX(0)}
+
+        /* ─── COUNTER ANIMATION ─── */
+        .sn{display:inline-block}
+        .sn.animated{animation:count-pop .6s cubic-bezier(.175,.885,.32,1.275)}
+        @keyframes count-pop{0%{transform:scale(0);opacity:0}60%{transform:scale(1.2)}100%{transform:scale(1);opacity:1}}
+
+        /* ─── NAV SCROLL EFFECT ─── */
+        nav.scrolled{padding:.6rem 2rem;box-shadow:0 4px 30px rgba(0,0,0,.4)}
+        nav{transition:all .3s}
+
+        /* ─── CERT CARD TILT ─── */
+        .cc{transition:all .4s}.cc:hover{transform:translateY(-4px) rotateX(2deg);box-shadow:0 12px 30px rgba(0,0,0,.3)}
+
+        /* ─── HERO ENTRANCE ─── */
+        .hero-content{animation:hero-slide 1s ease-out .2s both}
+        .photo-wrap{animation:hero-slide 1s ease-out .5s both}
+        @keyframes hero-slide{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+
+        /* ─── DOWNLOAD BUTTON ─── */
+        .btn-dl{background:transparent;color:var(--accent);border:1px solid var(--accent);position:relative;overflow:hidden}
+        .btn-dl::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(0,212,170,.15),transparent);transition:left .5s}
+        .btn-dl:hover::before{left:100%}
+        .btn-dl:hover{box-shadow:0 0 25px var(--aglow);transform:translateY(-2px)}
+
+        /* ─── SECTION LINE ANIMATION ─── */
+        .sd{transform:scaleX(0);transform-origin:left;transition:transform .8s ease-out}
+        .fi.v .sd{transform:scaleX(1)}
+
+        /* ─── SMOOTH SCROLL INDICATOR ─── */
+        .scroll-hint{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.5rem;animation:bounce 2s infinite}
+        .scroll-hint span{font-family:var(--fm);font-size:.7rem;color:var(--t3);letter-spacing:.1em}
+        .scroll-arrow{width:20px;height:20px;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(45deg)}
+        @keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(10px)}}
+
+        [data-fr]{display:none}body.fr [data-en]{display:none!important}body.fr [data-fr]{display:revert!important}
+        body.fr a[data-fr]{display:inline-flex!important}
+        body:not(.fr) a[data-en]{display:inline-flex}
+        body.fr span[data-fr],body.fr p[data-fr],body.fr li[data-fr]{display:inline!important}
+        body.fr div[data-fr],body.fr h2[data-fr],body.fr h3[data-fr]{display:block!important}
+    </style>
+</head>
+<body>
+<nav>
+    <div class="nav-logo">jediel<span>@</span>sec<span>:~$</span></div>
+    <div class="nav-right">
+        <ul class="nav-links">
+            <li><a href="#about" data-en>About</a><a href="#about" data-fr>À propos</a></li>
+            <li><a href="#xp">Experience</a></li>
+            <li><a href="#proj" data-en>Projects</a><a href="#proj" data-fr>Projets</a></li>
+            <li><a href="#skills" data-en>Skills</a><a href="#skills" data-fr>Compétences</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="toggle-group">
+            <div class="lang-switch">
+                <button class="lang-btn active" id="ben" onclick="setL('en')">EN</button>
+                <button class="lang-btn" id="bfr" onclick="setL('fr')">FR</button>
+            </div>
+            <div class="theme-switch">
+                <button class="theme-btn" id="btn-dark" onclick="setTheme('dark')" title="Dark">🌙</button>
+                <button class="theme-btn" id="btn-light" onclick="setTheme('light')" title="Light">☀️</button>
+            </div>
+        </div>
+        <button class="hamburger" onclick="document.querySelector('.nav-links').classList.toggle('active')">☰</button>
+    </div>
+</nav>
+
+<canvas id="particles"></canvas>
+
+<section class="hero">
+<div class="hero-inner">
+<div class="hero-content">
+    <div class="hero-tag"><span data-en>Open to opportunities</span><span data-fr>Ouvert aux opportunités</span></div>
+    <h1>Jediel <span class="hl">ADEFOULOU</span></h1>
+    <p class="hero-desc" data-en>Cybersecurity Analyst & Operations Leader with 6+ years of experience. Passionate about the intersection of AI and cybersecurity. Building tools to make the digital world safer — from Benin to the world.</p>
+    <p class="hero-desc" data-fr>Analyste en Cybersécurité & Responsable des Opérations avec 6+ ans d'expérience. Passionné par l'intersection de l'IA et de la cybersécurité. Je construis des outils pour un monde numérique plus sûr — du Bénin vers le monde.</p>
+    <div class="hero-links">
+        <a href="#contact" class="btn bp"><span data-en>Get in Touch →</span><span data-fr>Me Contacter →</span></a>
+        <a href="#proj" class="btn bo"><span data-en>View Projects</span><span data-fr>Voir les Projets</span></a>
+        <a href="Jediel_ADEFOULOU_CV_EN.pdf" download class="btn btn-dl" data-en>⬇ Download CV (EN)</a>
+        <a href="Jediel_ADEFOULOU_CV_FR.pdf" download class="btn btn-dl" data-fr>⬇ Télécharger CV (FR)</a>
+    </div>
+</div>
+<div class="photo-wrap"><img src="jediel.png" alt="Jediel ADEFOULOU"></div>
+</div>
+<div class="scroll-hint"><span>SCROLL</span><div class="scroll-arrow"></div></div>
+</section>
+
+<section id="about" class="fi">
+<div class="sh">
+    <div class="sl">01 — <span data-en>About</span><span data-fr>À propos</span></div>
+    <h2 class="st" data-en>Who I am</h2><h2 class="st" data-fr>Qui je suis</h2>
+    <div class="sd"></div>
+</div>
+<div class="about-grid">
+<div class="about-text">
+    <div data-en>
+        <p>I'm a cybersecurity professional based in Benin with a Master's degree in IT Security from IFRI (University of Abomey-Calavi). My journey started in software engineering before evolving into cybersecurity, giving me a unique perspective that bridges development and security.</p>
+        <p>Currently serving as Chief Operating Officer and Cybersecurity Analyst at CyberSpector, I lead security solution development teams and manage deployment projects. I'm also deeply involved in the Internet governance ecosystem as Technical and Training Manager at ISOC Benin Chapter, where I helped create Benin's first IXP (CotIX).</p>
+        <p>My current research focuses on the intersection of Artificial Intelligence and cybersecurity — I'm building an AI-driven platform for automated passive reconnaissance auditing. I believe the future of cybersecurity in Africa depends on building homegrown solutions.</p>
+    </div>
+    <div data-fr>
+        <p>Je suis un professionnel de la cybersécurité basé au Bénin, titulaire d'un Master en Sécurité Informatique de l'IFRI (Université d'Abomey-Calavi). Mon parcours a débuté en génie logiciel avant d'évoluer vers la cybersécurité, me donnant une perspective unique entre développement et sécurité.</p>
+        <p>Actuellement Responsable des Opérations et Analyste en Cybersécurité chez CyberSpector, je dirige des équipes de développement de solutions de sécurité et gère des projets de déploiement. Je suis également Responsable Technique et de la Formation au Chapitre Béninois de l'Internet Society, où j'ai contribué à la création du premier IXP du Bénin (CotIX).</p>
+        <p>Mes recherches actuelles portent sur l'intersection de l'IA et de la cybersécurité — je développe une plateforme pilotée par l'IA pour l'automatisation d'audits de reconnaissance passive. Je crois que l'avenir de la cybersécurité en Afrique dépend de la construction de solutions locales.</p>
+    </div>
+</div>
+<div class="about-stats">
+    <div class="stat"><div class="sn">6+</div><div class="slb" data-en>Years of Experience</div><div class="slb" data-fr>Années d'Expérience</div></div>
+    <div class="stat"><div class="sn">5+</div><div class="slb">Organisations</div></div>
+    <div class="stat"><div class="sn">3</div><div class="slb" data-en>Countries Worked With</div><div class="slb" data-fr>Pays de Collaboration</div></div>
+    <div class="stat"><div class="sn">10+</div><div class="slb" data-en>Training Sessions Led</div><div class="slb" data-fr>Formations Animées</div></div>
+</div>
+</div>
+</section>
+
+<section id="xp" class="fi">
+<div class="sh">
+    <div class="sl">02 — Experience</div>
+    <h2 class="st" data-en>Where I've worked</h2><h2 class="st" data-fr>Mon parcours professionnel</h2>
+    <div class="sd"></div>
+</div>
+<div class="tl">
+    <div class="ti">
+        <div class="td" data-en>Jan 2025 — Present</div><div class="td" data-fr>Jan 2025 — Aujourd'hui</div>
+        <div class="tr" data-en>Chief Operating Officer & Cybersecurity Analyst</div><div class="tr" data-fr>Responsable des Opérations & Analyste Cybersécurité</div>
+        <div class="tc">CyberSpector — Bénin</div>
+        <div class="tds" data-en>Leading cybersecurity solution development teams. Managing deployment and integration projects. Representing the company at cybersecurity events. Drafting proposals for tenders and pitches.</div>
+        <div class="tds" data-fr>Direction d'équipes de développement de solutions cybersécurité. Gestion de projets de déploiement et d'intégration. Représentation lors d'événements. Rédaction de propositions pour appels d'offres.</div>
+        <div class="tags"><span class="tag">Team Leadership</span><span class="tag">Project Management</span><span class="tag">OSINT</span><span class="tag">DevSec</span></div>
+    </div>
+    <div class="ti">
+        <div class="td" data-en>May 2024 — Dec 2024</div><div class="td" data-fr>Mai 2024 — Déc 2024</div>
+        <div class="tr">Data Engineer Consultant</div>
+        <div class="tc">Internet Society — Remote</div>
+        <div class="tds" data-en>Updated and optimized the Internet Resilience database on ISOC's Pulse platform. Designed new Django APIs, wrote Python scripts for data analysis, and built Plotly visualizations.</div>
+        <div class="tds" data-fr>Mise à jour et optimisation de la base de données Internet Resilience sur la plateforme Pulse. Conception de nouvelles API Django, scripts Python d'analyse, et visualisations Plotly.</div>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Django</span><span class="tag">SQL</span><span class="tag">Plotly</span></div>
+    </div>
+    <div class="ti">
+        <div class="td" data-en>Feb 2024 — Apr 2024</div><div class="td" data-fr>Fév 2024 — Avr 2024</div>
+        <div class="tr">Cybersecurity Validation Analyst</div>
+        <div class="tc">Virtually Testing Foundation — Remote (Los Angeles, USA)</div>
+        <div class="tds" data-en>Security assessments using AttackIQ. Built emulation sub-networks with simulated attackers. Tested against live ransomware binaries using ELK stack. Purple Teaming and penetration testing.</div>
+        <div class="tds" data-fr>Évaluations de sécurité avec AttackIQ. Création de sous-réseaux d'émulation. Tests contre des rançongiciels actifs avec la pile ELK. Purple Teaming et tests d'intrusion.</div>
+        <div class="tags"><span class="tag">AttackIQ</span><span class="tag">MITRE ATT&CK</span><span class="tag">ELK Stack</span><span class="tag">Purple Team</span></div>
+    </div>
+    <div class="ti">
+        <div class="td" data-en>Mar 2023 — Present</div><div class="td" data-fr>Mars 2023 — Aujourd'hui</div>
+        <div class="tr" data-en>Technical & Training Manager</div><div class="tr" data-fr>Responsable Technique et de la Formation</div>
+        <div class="tc">ISOC Benin Chapter — <span data-en>Volunteer</span><span data-fr>Bénévole</span></div>
+        <div class="tds" data-en>Maintaining isoc.bj. Organizing training on network operations, encryption, BGP, and internet governance. Key contributor to Benin's IXP (CotIX). MANRS Ambassador 2023.</div>
+        <div class="tds" data-fr>Maintenance de isoc.bj. Organisation de formations (réseau, chiffrement, BGP, gouvernance Internet). Contribution clé au CotIX. Ambassadeur MANRS 2023.</div>
+        <div class="tags"><span class="tag">MANRS</span><span class="tag">IXP</span><span class="tag">Internet Governance</span><span class="tag">Training</span></div>
+    </div>
+    <div class="ti">
+        <div class="td">Nov 2020 — Sep 2022</div>
+        <div class="tr">Software Engineer</div>
+        <div class="tc">SLI AFRIKA — Bénin</div>
+        <div class="tds" data-en>Built RESTful and serverless APIs with Node.js and Laravel. Managed AWS EC2 infrastructure. Implemented CI/CD pipelines with GitLab CI.</div>
+        <div class="tds" data-fr>Création d'API RESTful et serverless avec Node.js et Laravel. Gestion d'infrastructure AWS EC2. Pipelines CI/CD avec GitLab CI.</div>
+        <div class="tags"><span class="tag">Node.js</span><span class="tag">Laravel</span><span class="tag">AWS</span><span class="tag">CI/CD</span></div>
+    </div>
+</div>
+</section>
+
+<section id="proj" class="fi">
+<div class="sh">
+    <div class="sl">03 — <span data-en>Projects</span><span data-fr>Projets</span></div>
+    <h2 class="st" data-en>What I've built</h2><h2 class="st" data-fr>Ce que j'ai construit</h2>
+    <div class="sd"></div>
+</div>
+<div class="pg stagger fi">
+    <div class="pc"><div class="pi">🤖</div><div class="pt" data-en>AI-Powered Passive Reconnaissance Auditor</div><div class="pt" data-fr>Plateforme d'Audit de Reconnaissance Passive par IA</div><div class="pdesc" data-en>AI-driven platform that automates passive reconnaissance and delivers audit reports by email. Built with N8N, Flask, Nginx — Master's thesis project.</div><div class="pdesc" data-fr>Plateforme IA qui automatise la reconnaissance passive et envoie des rapports d'audit par mail. N8N, Flask, Nginx — projet de soutenance Master.</div><div class="tags"><span class="tag">AI</span><span class="tag">Flask</span><span class="tag">N8N</span><span class="tag">Cybersecurity</span></div></div>
+    <div class="pc"><div class="pi">🔍</div><div class="pt">MANRS+ Supply Chain Security Tool</div><div class="pdesc" data-en>Visualizes network compliance (ASN) and verifies MANRS conformity across supply chains. Presented at MANRS Symposium 2023.</div><div class="pdesc" data-fr>Visualise la conformité des réseaux (ASN) et vérifie la conformité MANRS dans les chaînes d'approvisionnement. Présenté au Symposium MANRS 2023.</div><a href="https://isoc.bj/manrs-new-observatory-tools/" class="pl" target="_blank"><span data-en>View Project →</span><span data-fr>Voir le Projet →</span></a></div>
+    <div class="pc"><div class="pi">🛡️</div><div class="pt" data-en>Benin Routing Security Initiative (BRSI)</div><div class="pt" data-fr>Initiative Béninoise pour la Sécurité du Routage (BRSI)</div><div class="pdesc" data-en>Co-led an assessment of routing security across Benin's ISPs. Built scripts to audit MANRS compliance and presented findings to stakeholders.</div><div class="pdesc" data-fr>Co-responsable d'une évaluation de la sécurité du routage des FAI béninois. Scripts d'audit MANRS et présentation aux acteurs de l'écosystème.</div><a href="https://isoc.bj/brsi/" class="pl" target="_blank"><span data-en>View Project →</span><span data-fr>Voir le Projet →</span></a></div>
+    <div class="pc"><div class="pi">🌐</div><div class="pt">CotIX — Benin's Internet Exchange Point</div><div class="pdesc" data-en>Contributed to creating Benin's first IXP with Internet Society support. Network/system configuration and technical planning.</div><div class="pdesc" data-fr>Contribution à la création du premier IXP du Bénin avec l'Internet Society. Configuration réseau/système et planification technique.</div><div class="tags"><span class="tag">IXP</span><span class="tag">BGP</span><span class="tag">Network</span></div></div>
+    <div class="pc"><div class="pi">🔐</div><div class="pt" data-en>OSINT Solution Development</div><div class="pt" data-fr>Développement de Solution OSINT</div><div class="pdesc" data-en>At CyberSpector, contributing to OSINT solution development for cybersecurity investigations. OSINT scripts and secure web development.</div><div class="pdesc" data-fr>Chez CyberSpector, contribution au développement d'une solution OSINT pour les investigations. Scripts OSINT et développement web sécurisé.</div><div class="tags"><span class="tag">OSINT</span><span class="tag">Python</span><span class="tag">Investigation</span></div></div>
+    <div class="pc"><div class="pi">📝</div><div class="pt" data-en>Cybersecurity Writing — Africa Cybersecurity Mag</div><div class="pt" data-fr>Rédaction Cybersécurité — Africa Cybersecurity Mag</div><div class="pdesc" data-en>Author of cybersecurity articles and "CyberAdvice" column. Short awareness videos about online threats for African audiences.</div><div class="pdesc" data-fr>Auteur d'articles cybersécurité et chronique « CyberConseils ». Vidéos de sensibilisation aux menaces en ligne pour le public africain.</div><div class="tags"><span class="tag">Writing</span><span class="tag">Awareness</span><span class="tag">Video</span></div></div>
+</div>
+</section>
+
+<section id="skills" class="fi">
+<div class="sh">
+    <div class="sl">04 — <span data-en>Skills</span><span data-fr>Compétences</span></div>
+    <h2 class="st" data-en>What I work with</h2><h2 class="st" data-fr>Mes outils et savoir-faire</h2>
+    <div class="sd"></div>
+</div>
+<div class="sg">
+    <div class="sk"><h3 data-en>// Cybersecurity</h3><h3 data-fr>// Cybersécurité</h3><ul class="skl">
+        <li data-en>Security Auditing (Code, Infra, Org)</li><li data-fr>Audit de Sécurité (Code, Infra, Org)</li>
+        <li>MITRE ATT&CK Framework</li>
+        <li data-en>OSINT & Digital Investigation</li><li data-fr>OSINT & Investigation Numérique</li>
+        <li>Red / Blue / Purple Team</li>
+        <li data-en>Vulnerability Assessment & Pen Testing</li><li data-fr>Évaluation de Vulnérabilités & Pen Testing</li>
+        <li data-en>Incident Response & Reporting</li><li data-fr>Réponse aux Incidents & Rapports</li>
+    </ul></div>
+    <div class="sk"><h3>// Development & DevSecOps</h3><ul class="skl">
+        <li>Python (Django, FastAPI, Scripting)</li><li>Node.js, PHP (Laravel, Symfony)</li>
+        <li>Docker, Kubernetes, CI/CD</li><li>AWS, GCP</li><li>PostgreSQL, MySQL, MongoDB</li><li>Git (GitHub, GitLab)</li>
+    </ul></div>
+    <div class="sk"><h3>// AI & Research</h3><ul class="skl">
+        <li>N8N Automation</li><li>RAG (Retrieval-Augmented Generation)</li><li>Ollama, LMStudio</li>
+        <li data-en>Data Analysis (Pandas, NumPy, Plotly)</li><li data-fr>Analyse de Données (Pandas, NumPy, Plotly)</li>
+        <li data-en>AI-Cybersecurity Research</li><li data-fr>Recherche IA-Cybersécurité</li>
+    </ul></div>
+    <div class="sk"><h3 data-en>// Leadership & Operations</h3><h3 data-fr>// Leadership & Opérations</h3><ul class="skl">
+        <li data-en>Team & Project Management</li><li data-fr>Gestion d'Équipe & de Projet</li>
+        <li data-en>Technical Training & Public Speaking</li><li data-fr>Formation Technique & Prise de Parole</li>
+        <li data-en>Proposal & Tender Writing</li><li data-fr>Rédaction d'Appels d'Offres</li>
+        <li>Internet Governance (MANRS, IXP)</li>
+        <li data-en>Languages: French (Native), English (B1+)</li><li data-fr>Langues : Français (Courant), Anglais (B1+)</li>
+    </ul></div>
+</div>
+</section>
+
+<section id="certs" class="fi">
+<div class="sh">
+    <div class="sl">05 — Certifications</div>
+    <h2 class="st" data-en>Credentials</h2><h2 class="st" data-fr>Certifications & Diplômes</h2>
+    <div class="sd"></div>
+</div>
+<div class="cg stagger fi">
+    <div class="cc"><div class="cy">2025</div><div class="cn">Google Cybersecurity Certificate</div><div class="ci">Google / Coursera</div></div>
+    <div class="cc"><div class="cy">2025</div><div class="cn">Foundation of Ethical Hacking</div><div class="ci">—</div></div>
+    <div class="cc"><div class="cy">2024</div><div class="cn">AfPIF Fellowship Program</div><div class="ci">Internet Society</div></div>
+    <div class="cc"><div class="cy">2024</div><div class="cn">MITRE ATT&CK Navigator</div><div class="ci">AttackIQ</div></div>
+    <div class="cc"><div class="cy">2024</div><div class="cn">OSINT Certificate</div><div class="ci">Cybrary</div></div>
+    <div class="cc"><div class="cy">2024</div><div class="cn">Internet Governance Fellowship</div><div class="ci">PAYAIG</div></div>
+    <div class="cc"><div class="cy">2023</div><div class="cn">MANRS Mentor & Ambassador</div><div class="ci">Internet Society</div></div>
+    <div class="cc"><div class="cy">2022</div><div class="cn">Cloud Developer</div><div class="ci">Udacity</div></div>
+</div>
+</section>
+
+<section id="blog" class="fi">
+<div class="sh">
+    <div class="sl">06 — Blog & Cheat Sheets</div>
+    <h2 class="st" data-en>Knowledge Base</h2><h2 class="st" data-fr>Base de Connaissances</h2>
+    <div class="sd"></div>
+</div>
+<div class="bp-hold">
+    <p data-en>📚 A curated collection of cybersecurity cheat sheets, research notes, and articles — coming soon.</p>
+    <p data-fr>📚 Une collection de cheat sheets cybersécurité, notes de recherche et articles — bientôt disponible.</p>
+    <p class="coming">// initializing knowledge_base<span class="cur"></span></p>
+</div>
+</section>
+
+<section id="contact" class="fi">
+<div class="sh" style="text-align:center">
+    <div class="sl">07 — Contact</div>
+    <h2 class="st" data-en>Let's Connect</h2><h2 class="st" data-fr>Restons en Contact</h2>
+    <div class="sd" style="margin:1rem auto 0"></div>
+</div>
+<div class="cc-content">
+    <p data-en>I'm open to cybersecurity roles, consulting opportunities, research collaborations, and speaking engagements. Let's build a more secure digital Africa together.</p>
+    <p data-fr>Je suis ouvert aux postes en cybersécurité, consulting, collaborations de recherche et conférences. Construisons ensemble une Afrique numérique plus sûre.</p>
+    <div class="cls">
+        <a href="/cdn-cgi/l/email-protection#ca85a4afb9a3a7afe4abaeafaca5bfa6a5bf8aada7aba3a6e4a9a5a7" class="cl">✉ Email</a>
+        <a href="https://www.linkedin.com/in/jedade" class="cl" target="_blank">💼 LinkedIn</a>
+        <a href="https://github.com/jedade" class="cl" target="_blank">🖥 GitHub</a>
+        <a href="https://gitlab.com/Jedade" class="cl" target="_blank">🦊 GitLab</a>
+    </div>
+</div>
+</section>
+
+<footer>
+    <p>© 2026 Jediel ADEFOULOU — <span data-en>Built with purpose from Benin</span><span data-fr>Construit avec passion depuis le Bénin</span> 🇧🇯</p>
+</footer>
+
+<script>
+function setL(l){
+    document.body.classList.toggle('fr',l==='fr');
+    document.getElementById('ben').classList.toggle('active',l==='en');
+    document.getElementById('bfr').classList.toggle('active',l==='fr');
+    try{localStorage.setItem('lang',l)}catch(e){}
+}
+try{const s=localStorage.getItem('lang');if(s)setL(s)}catch(e){}
+
+// Theme toggle
+function setTheme(t){
+    document.body.classList.toggle('light',t==='light');
+    document.getElementById('btn-dark').classList.toggle('active',t==='dark');
+    document.getElementById('btn-light').classList.toggle('active',t==='light');
+    try{localStorage.setItem('theme',t)}catch(e){}
+    // Update particles color
+    if(window.updateParticleColor) window.updateParticleColor();
+}
+// Restore saved theme, default dark
+try{const t=localStorage.getItem('theme');if(t)setTheme(t);else document.getElementById('btn-dark').classList.add('active')}catch(e){document.getElementById('btn-dark').classList.add('active')}
+
+// Scroll reveal
+const obs=new IntersectionObserver(e=>{e.forEach(x=>{
+    if(x.isIntersecting){
+        x.target.classList.add('v');
+        x.target.querySelectorAll('.sn').forEach(n=>{
+            if(!n.dataset.done){
+                n.dataset.done='1';n.classList.add('animated');
+                const t=n.textContent,num=parseInt(t);
+                if(!isNaN(num)){let c=0;const s=Math.max(1,Math.floor(num/15));
+                const i=setInterval(()=>{c+=s;if(c>=num){c=num;clearInterval(i)}n.textContent=c+'+'},50)}
+            }
+        });
+    }
+})},{threshold:.15});
+document.querySelectorAll('.fi,.stagger').forEach(el=>obs.observe(el));
+
+// Timeline items
+const tlO=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('v')})},{threshold:.2});
+document.querySelectorAll('.ti').forEach(el=>tlO.observe(el));
+
+// Nav scroll
+window.addEventListener('scroll',()=>{
+    document.querySelector('nav').classList.toggle('scrolled',window.scrollY>50);
+    const h=document.querySelector('.scroll-hint');
+    if(h&&window.scrollY>100)h.style.opacity='0';
+},{passive:true});
+
+// Mobile nav close
+document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.nav-links').classList.remove('active')));
+
+// Particles
+(function(){
+    const cv=document.getElementById('particles');if(!cv)return;
+    const ctx=cv.getContext('2d');let W,H;const pts=[];const N=50;
+    function rz(){W=cv.width=window.innerWidth;H=cv.height=window.innerHeight}
+    rz();window.addEventListener('resize',rz);
+    for(let i=0;i<N;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3,r:Math.random()*1.5+.5,o:Math.random()*.35+.1});
+    function getPC(){const s=getComputedStyle(document.body);return{r:s.getPropertyValue('--particle-r').trim(),g:s.getPropertyValue('--particle-g').trim(),b:s.getPropertyValue('--particle-b').trim()}}
+    window.updateParticleColor=function(){};
+    function draw(){
+        ctx.clearRect(0,0,W,H);
+        const pc=getPC();
+        for(let i=0;i<N;i++){
+            const p=pts[i];p.x+=p.vx;p.y+=p.vy;
+            if(p.x<0)p.x=W;if(p.x>W)p.x=0;if(p.y<0)p.y=H;if(p.y>H)p.y=0;
+            ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+            ctx.fillStyle='rgba('+pc.r+','+pc.g+','+pc.b+','+p.o+')';ctx.fill();
+            for(let j=i+1;j<N;j++){
+                const q=pts[j],dx=p.x-q.x,dy=p.y-q.y,d=Math.sqrt(dx*dx+dy*dy);
+                if(d<140){ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);
+                ctx.strokeStyle='rgba('+pc.r+','+pc.g+','+pc.b+','+(0.07*(1-d/140))+')';ctx.lineWidth=.5;ctx.stroke()}
+            }
+        }
+        requestAnimationFrame(draw);
+    }
+    draw();
+})();
+
+// 3D tilt on project cards
+document.querySelectorAll('.pc').forEach(c=>{
+    c.addEventListener('mousemove',e=>{
+        const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+        c.style.transform='translateY(-8px) rotateY('+x*6+'deg) rotateX('+(-y*6)+'deg)';
+    });
+    c.addEventListener('mouseleave',()=>{c.style.transform=''});
+});
+</script>
+</body>
+</html>
